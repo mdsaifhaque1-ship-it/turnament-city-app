@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Turnament City — Official eFootball Tournament App (APK Download)</title>
+    <meta name="description" content="Download Turnament City (Tournament City) Official Android APK v2.0. Compete in eFootball tournaments in Bangladesh with live standings, match chat, instant payout &amp; refer bonus.">
+    <meta name="keywords" content="Turnament City, Turnament City APK, Turnament City App, Tournament City, Tournament City APK, eFootball Tournament Bangladesh, Turnament City Download">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#FFFFFF">
+    <link rel="canonical" href="https://mdsaifhaque1-ship-it.github.io/turnament-city-app/">
+
+    <!-- Open Graph / Social Share Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Turnament City">
+    <meta property="og:url" content="https://mdsaifhaque1-ship-it.github.io/turnament-city-app/">
+    <meta property="og:title" content="Turnament City — Official eFootball Tournament App">
+    <meta property="og:description" content="Download Turnament City Official Android APK v2.0 • Live eFootball Tournaments &amp; Fast Payout">
+    <meta property="og:image" content="https://mdsaifhaque1-ship-it.github.io/turnament-city-app/app_logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Turnament City — Official App Download">
+    <meta name="twitter:description" content="Download official Turnament City APK for eFootball tournaments in Bangladesh.">
+    <meta name="twitter:image" content="https://mdsaifhaque1-ship-it.github.io/turnament-city-app/app_logo.png">
+
+    <link rel="icon" type="image/png" href="app_logo.png">
+    <link rel="apple-touch-icon" href="app_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Structured Data for Google Search -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Turnament City",
+      "alternateName": "Tournament City",
+      "url": "https://mdsaifhaque1-ship-it.github.io/turnament-city-app/",
+      "image": "https://mdsaifhaque1-ship-it.github.io/turnament-city-app/app_logo.png",
+      "softwareVersion": "2.0",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "GameApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "description": "Turnament City official eFootball tournament Android application featuring live tournaments, points tables, in-app match chat, instant payouts, and referral bonus."
+    }
+    </script>
+
+    <style>
+        :root {
+            --bg-page: #F3F5F8;
+            --surface: #FFFFFF;
+            --surface-soft: #F8FAFC;
+            --border: #E5E7EB;
+            --border-strong: #D1D5DB;
+            --text-primary: #111827;
+            --text-secondary: #4B5563;
+            --text-muted: #6B7280;
+            --brand-green: #01875F;
+            --brand-green-hover: #01704F;
+            --brand-green-soft: #ECFDF5;
+            --brand-blue: #2563EB;
+            --brand-amber: #B45309;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            min-height: 100%;
+            background: var(--bg-page);
+            color: var(--text-primary);
+            font-family: 'Plus Jakarta Sans', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100dvh;
+        }
+
+        /* Simple Clean Top Navigation Bar */
+        .topbar {
+            width: 100%;
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        .topbar-inner {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 11px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .topbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-primary);
+        }
+
+        .topbar-brand img {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            background: #FFFFFF;
+        }
+
+        .topbar-brand span {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: -0.2px;
+        }
+
+        .topbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .icon-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--text-secondary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            cursor: pointer;
+            position: relative;
+            transition: background-color 0.15s ease;
+        }
+
+        .icon-btn:hover {
+            background: var(--surface-soft);
+        }
+
+        .icon-btn:active {
+            background: #EEF2F6;
+        }
+
+        .notif-dot {
+            position: absolute;
+            top: 7px;
+            right: 8px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #DC2626;
+            border: 1.5px solid #FFFFFF;
+            display: none;
+        }
+
+        .notif-dot.active {
+            display: block;
+        }
+
+        /* Main Page Container */
+        .page-wrap {
+            width: 100%;
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 16px 14px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex: 1;
+        }
+
+        /* Clean Card Base */
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 18px 16px;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        }
+
+        /* App Header Section (Store-like Clean Layout) */
+        .app-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .app-icon-box {
+            width: 76px;
+            height: 76px;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            background: #FFFFFF;
+            padding: 4px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+        }
+
+        .app-icon-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 14px;
+            display: block;
+        }
+
+        .app-title-block {
+            min-width: 0;
+            flex: 1;
+        }
+
+        .app-title {
+            font-size: 21px;
+            font-weight: 800;
+            color: var(--text-primary);
+            line-height: 1.2;
+            letter-spacing: -0.3px;
+        }
+
+        .app-subtitle {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        .app-badges {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .badge-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 11.5px;
+            font-weight: 600;
+            padding: 3px 9px;
+            border-radius: 6px;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+
+        .badge-tag.verified {
+            background: var(--brand-green-soft);
+            border-color: #A7F3D0;
+            color: #065F46;
+        }
+
+        .hero-desc {
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+            font-size: 14px;
+            line-height: 1.55;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        /* Quick Specs Row (File Info Only — No User Count) */
+        .app-specs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 11px 0;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .spec-item {
+            padding: 0 6px;
+        }
+
+        .spec-item + .spec-item {
+            border-left: 1px solid var(--border);
+        }
+
+        .spec-val {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .spec-lbl {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* Referral Banner (Shown only with ?ref=CODE) */
+        .ref-banner {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: #FFFBEB;
+            border: 1px solid #FDE68A;
+            border-radius: 12px;
+            padding: 10px 12px;
+            margin-bottom: 14px;
+        }
+
+        .ref-banner.show {
+            display: flex;
+        }
+
+        .ref-kicker {
+            font-size: 11px;
+            font-weight: 600;
+            color: #92400E;
+        }
+
+        .ref-code-val {
+            font-size: 15px;
+            font-weight: 800;
+            color: #78350F;
+            letter-spacing: 0.6px;
+            margin-top: 1px;
+        }
+
+        .ref-copy-btn {
+            background: #FFFFFF;
+            border: 1px solid #FCD34D;
+            color: #92400E;
+            border-radius: 8px;
+            padding: 7px 11px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        .ref-copy-btn:active {
+            background: #FEF3C7;
+        }
+
+        /* Clean Download Button */
+        .dl-btn {
+            width: 100%;
+            min-height: 48px;
+            border-radius: 12px;
+            background: var(--brand-green);
+            color: #FFFFFF;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            font-size: 15px;
+            font-weight: 700;
+            padding: 12px 18px;
+            transition: background-color 0.15s ease, transform 0.12s ease;
+        }
+
+        .dl-btn:hover {
+            background: var(--brand-green-hover);
+        }
+
+        .dl-btn:active {
+            transform: scale(0.985);
+        }
+
+        .dl-note {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px 12px;
+            margin-top: 10px;
+            font-size: 11.5px;
+            color: var(--text-muted);
+        }
+
+        .dl-note span {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .dl-note i {
+            color: var(--brand-green);
+            font-size: 12px;
+        }
+
+        /* Section Title */
+        .sec-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        /* 2x2 Clean Feature List */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .feat-item {
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px;
+        }
+
+        .feat-ico {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .feat-ico.blue { background: #EFF6FF; color: #2563EB; }
+        .feat-ico.green { background: #ECFDF5; color: #059669; }
+        .feat-ico.amber { background: #FFFBEB; color: #D97706; }
+        .feat-ico.slate { background: #F1F5F9; color: #334155; }
+
+        .feat-item h3 {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 2px;
+        }
+
+        .feat-item p {
+            font-size: 11.5px;
+            color: var(--text-muted);
+            line-height: 1.35;
+        }
+
+        /* How to Install Accordion */
+        .install-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .install-trigger {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            cursor: pointer;
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-align: left;
+        }
+
+        .install-trigger .lead {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .install-trigger .lead i {
+            color: var(--brand-green);
+        }
+
+        .install-trigger .chev {
+            color: var(--text-muted);
+            font-size: 12px;
+            transition: transform 0.2s ease;
+        }
+
+        .install-card.open .install-trigger .chev {
+            transform: rotate(180deg);
+        }
+
+        .install-body {
+            display: none;
+            padding: 0 16px 14px;
+            border-top: 1px solid var(--border);
+        }
+
+        .install-card.open .install-body {
+            display: block;
+        }
+
+        .install-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-top: 11px;
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+            font-size: 12.5px;
+            line-height: 1.45;
+            color: var(--text-secondary);
+        }
+
+        .install-step b {
+            width: 21px;
+            height: 21px;
+            border-radius: 50%;
+            background: #EEF2F6;
+            color: var(--text-primary);
+            font-size: 11px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .safety-note {
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: var(--brand-green-soft);
+            border: 1px solid #A7F3D0;
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #065F46;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .safety-note i {
+            margin-top: 3px;
+            flex-shrink: 0;
+            color: var(--brand-green);
+        }
+
+        /* Clean Social / Support Pills */
+        .social-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background-color 0.15s ease;
+        }
+
+        .social-link:hover {
+            background: var(--surface-soft);
+        }
+
+        .social-link.tg i { color: #0284C7; }
+        .social-link.yt i { color: #DC2626; }
+        .social-link.fb i { color: #2563EB; }
+        .social-link.wa i { color: #16A34A; }
+
+        /* Clean Footer */
+        .site-footer {
+            text-align: center;
+            padding: 8px 12px 16px;
+            font-size: 11.5px;
+            color: var(--text-muted);
+        }
+
+        /* Clean Modals */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.45);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 60;
+        }
+
+        .modal-overlay.show {
+            display: flex;
+        }
+
+        .modal-box {
+            width: 100%;
+            max-width: 380px;
+            background: #FFFFFF;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 18px;
+            box-shadow: 0 16px 36px rgba(15, 23, 42, 0.16);
+        }
+
+        .modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .modal-head h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .modal-close {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--surface-soft);
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .modal-body {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+            font-size: 13.5px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+
+        .menu-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 11px 12px;
+            border-radius: 10px;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .menu-btn i.lead {
+            color: var(--brand-green);
+            margin-right: 8px;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #111827;
+            color: #FFFFFF;
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 12.5px;
+            font-weight: 600;
+            display: none;
+            z-index: 999;
+            white-space: nowrap;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.25);
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="#" class="topbar-brand">
+                <img src="app_logo.png" alt="Turnament City Logo">
+                <span>Turnament City</span>
+            </a>
+            <div class="topbar-actions">
+                <button type="button" class="icon-btn" aria-label="App Notices" onclick="openModal('noticeModal')">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notif-dot" id="notifPingDot"></span>
+                </button>
+                <button type="button" class="icon-btn" aria-label="Menu" onclick="openModal('menuModal')">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <!-- Main App Download Card -->
+        <section class="card">
+            <div class="app-header">
+                <div class="app-icon-box">
+                    <img src="app_logo.png" alt="Turnament City">
+                </div>
+                <div class="app-title-block">
+                    <h1 class="app-title">Turnament City</h1>
+                    <div class="app-subtitle">eFootball Tournament Platform</div>
+                    <div class="app-badges">
+                        <span class="badge-tag verified"><i class="fa-solid fa-circle-check"></i> Official APK</span>
+                        <span class="badge-tag" id="versionTagText">v2.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="hero-desc">
+                বাংলাদেশের eFootball টুর্নামেন্ট প্ল্যাটফর্ম — ম্যাচ খেলুন এবং জিতুন ক্যাশ প্রাইজ।
+            </p>
+
+            <div class="app-specs">
+                <div class="spec-item">
+                    <div class="spec-val">Android</div>
+                    <div class="spec-lbl">Platform</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-val">bKash / Nagad</div>
+                    <div class="spec-lbl">Fast Payout</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-val">Free</div>
+                    <div class="spec-lbl">App Download</div>
+                </div>
+            </div>
+
+            <!-- Auto-shown Referral Banner when ?ref=CODE is present -->
+            <div class="ref-banner" id="vipRefTicket">
+                <div>
+                    <div class="ref-kicker">Invite Refer Code</div>
+                    <div class="ref-code-val" id="refCodeText">----</div>
+                </div>
+                <button type="button" class="ref-copy-btn" onclick="copyRefCode(false)">
+                    <i class="fa-regular fa-copy"></i> Copy
+                </button>
+            </div>
+
+            <a href="https://github.com/mdsaifhaque1-ship-it/turnament-city-app/releases/latest/download/TurnamentCity.apk" download="TurnamentCity.apk" id="downloadNowBtn" class="dl-btn" onclick="onDownloadClick(event)">
+                <i class="fa-solid fa-download"></i>
+                <span>Download APK</span>
+            </a>
+
+            <div class="dl-note">
+                <span><i class="fa-solid fa-shield-halved"></i> Verified APK</span>
+                <span><i class="fa-solid fa-percent"></i> 10% Refer Bonus</span>
+            </div>
+        </section>
+
+        <!-- Features Card -->
+        <section class="card" aria-label="App Features">
+            <h2 class="sec-title">অ্যাপের সুবিধাসমূহ</h2>
+            <div class="features-grid">
+                <div class="feat-item">
+                    <div class="feat-ico blue"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Live Match Chat</h3>
+                    <p>ম্যাচের ভেতরেই সরাসরি চ্যাট রুম</p>
+                </div>
+                <div class="feat-item">
+                    <div class="feat-ico green"><i class="fa-solid fa-wallet"></i></div>
+                    <h3>Instant Payout</h3>
+                    <p>bKash, Nagad ও Rocket উইথড্র</p>
+                </div>
+                <div class="feat-item">
+                    <div class="feat-ico amber"><i class="fa-solid fa-table-list"></i></div>
+                    <h3>Points &amp; Fixtures</h3>
+                    <p>লাইভ পয়েন্ট টেবিল ও ফিক্সচার</p>
+                </div>
+                <div class="feat-item">
+                    <div class="feat-ico slate"><i class="fa-solid fa-headset"></i></div>
+                    <h3>Admin Support</h3>
+                    <p>যেকোনো সমস্যায় সরাসরি সাপোর্ট</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Install & Safety Accordion -->
+        <div class="install-card open" id="installAccordion">
+            <button type="button" class="install-trigger" onclick="document.getElementById('installAccordion').classList.toggle('open')">
+                <span class="lead"><i class="fa-solid fa-shield-halved"></i> ডাউনলোড, ইনস্টল ও নিরাপত্তা তথ্য</span>
+                <i class="fa-solid fa-chevron-down chev"></i>
+            </button>
+            <div class="install-body">
+                <div class="install-step"><b>1</b><span><strong>Download APK</strong> চাপার পর Chrome-এ <em>"File might be harmful"</em> দেখালে <strong>Download anyway</strong> দিন (Play Store-এর বাইরের সব APK-তেই Google এটি দেখায়)।</span></div>
+                <div class="install-step"><b>2</b><span>ফাইল ওপেন করে <strong>Install</strong> দিন। Play Protect পপআপ এলে <strong>More details → Install anyway</strong> চাপুন।</span></div>
+                <div class="install-step"><b>3</b><span>অ্যাপ ওপেন করে অ্যাকাউন্ট খুলুন (রেফার লিংক থেকে এলে কোড অটো বসে যাবে)।</span></div>
+                <div class="safety-note">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span><strong>১০০% নিরাপদ অ্যাপ:</strong> এটি ফোনের গ্যালারি/ফাইল, কন্টাক্ট, কল বা লোকেশনের কোনো পারমিশন নেয় না — শুধু ইন্টারনেট ও ম্যাচ নোটিফিকেশন ব্যবহার করে।</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Community & Support Links -->
+        <section class="card" aria-label="Community Links">
+            <h2 class="sec-title">কমিউনিটি ও সাপোর্ট</h2>
+            <div class="social-row">
+                <a href="#" id="socialTelegram" target="_blank" rel="noopener" class="social-link tg" onclick="onSocialClick(event, 'Telegram')">
+                    <i class="fa-brands fa-telegram"></i> Telegram
+                </a>
+                <a href="#" id="socialYoutube" target="_blank" rel="noopener" class="social-link yt" onclick="onSocialClick(event, 'YouTube')">
+                    <i class="fa-brands fa-youtube"></i> YouTube
+                </a>
+                <a href="#" id="socialFacebook" target="_blank" rel="noopener" class="social-link fb" onclick="onSocialClick(event, 'Facebook')">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+                <a href="#" id="socialWhatsapp" target="_blank" rel="noopener" class="social-link wa" onclick="onSocialClick(event, 'WhatsApp')">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            © <span id="yr"></span> Turnament City • Official eFootball Platform
+        </footer>
+    </main>
+
+    <!-- Notice Modal -->
+    <div class="modal-overlay" id="noticeModal" onclick="if(event.target===this)closeModal('noticeModal')">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h3><i class="fa-solid fa-bullhorn" style="color:var(--brand-green);"></i> App Notice</h3>
+                <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('noticeModal')"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="noticeModalBody">
+                <p><strong>Turnament City</strong> — বাংলাদেশের eFootball টুর্নামেন্ট প্ল্যাটফর্ম।</p>
+                <p>টুর্নামেন্টে অংশ নিন এবং দ্রুত উইথড্রয়াল সুবিধা পান।</p>
+                <p id="noticeAppVerLine" style="color:var(--brand-green);font-weight:700;">Latest Version: v2.0</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Menu Modal -->
+    <div class="modal-overlay" id="menuModal" onclick="if(event.target===this)closeModal('menuModal')">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h3><i class="fa-solid fa-bars" style="color:var(--brand-green);"></i> Menu</h3>
+                <button type="button" class="modal-close" aria-label="Close" onclick="closeModal('menuModal')"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <a href="https://github.com/mdsaifhaque1-ship-it/turnament-city-app/releases/latest/download/TurnamentCity.apk" download="TurnamentCity.apk" id="menuDownloadLink" class="menu-btn" onclick="closeModal('menuModal'); onDownloadClick(event);">
+                    <span><i class="fa-solid fa-download lead"></i> Download Official APK</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </a>
+                <button type="button" class="menu-btn" onclick="closeModal('menuModal'); const acc=document.getElementById('installAccordion'); acc.classList.add('open'); acc.scrollIntoView({behavior:'smooth',block:'center'});">
+                    <span><i class="fa-solid fa-circle-question lead"></i> How to Install APK</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <button type="button" class="menu-btn" onclick="closeModal('menuModal'); document.getElementById('socialWhatsapp').click();">
+                    <span><i class="fa-brands fa-whatsapp lead"></i> WhatsApp Support</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toastBox"></div>
+
+    <script>
+        let DIRECT_APK_URL = "https://github.com/mdsaifhaque1-ship-it/turnament-city-app/releases/latest/download/TurnamentCity.apk";
+        const DB_BASE = "https://e-football-turnament-e5839-default-rtdb.firebaseio.com";
+        document.getElementById('yr').textContent = new Date().getFullYear();
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('show');
+        }
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('show');
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById('toastBox');
+            box.textContent = msg;
+            box.style.display = 'block';
+            clearTimeout(window._tcToast);
+            window._tcToast = setTimeout(() => { box.style.display = 'none'; }, 2600);
+        }
+
+        // Referral Code Detection (?ref=CODE) + Deferred Auto-Referral Attribution
+        const urlParams = new URLSearchParams(window.location.search);
+        const rawRefParam = (urlParams.get('ref') || '').trim();
+        const refCode = rawRefParam.replace(/^#/, '').replace(/[^a-zA-Z0-9_-]/g, '').trim();
+        let _tcResolvedIpKey = '';
+        let _tcRefSavedPromise = null;
+
+        async function resolveVisitorIpKey() {
+            if (_tcResolvedIpKey) return _tcResolvedIpKey;
+            const endpoints = ['https://api64.ipify.org?format=json', 'https://api.ipify.org?format=json'];
+            for (const url of endpoints) {
+                try {
+                    const res = await fetch(url, { cache: 'no-store' });
+                    if (!res.ok) continue;
+                    const data = await res.json();
+                    const ip = String((data && data.ip) || '').trim();
+                    if (ip) {
+                        _tcResolvedIpKey = ip.replace(/[^a-zA-Z0-9]/g, '_');
+                        return _tcResolvedIpKey;
+                    }
+                } catch (_) {}
+            }
+            return '';
+        }
+
+        async function recordDeferredReferral(keepAlive) {
+            if (!refCode) return;
+            try {
+                const ipKey = await resolveVisitorIpKey();
+                if (!ipKey) return;
+                const payload = JSON.stringify({
+                    refCode: refCode,
+                    ts: Date.now(),
+                    sw: (window.screen && window.screen.width) || 0,
+                    sh: (window.screen && window.screen.height) || 0
+                });
+                await fetch(`${DB_BASE}/pendingReferrals/${ipKey}.json`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+                    body: payload,
+                    keepalive: !!keepAlive
+                });
+            } catch (_) {}
+        }
+
+        if (refCode) {
+            document.getElementById('refCodeText').textContent = refCode;
+            document.getElementById('vipRefTicket').classList.add('show');
+            _tcRefSavedPromise = recordDeferredReferral(false);
+        }
+
+        function copyRefCode(silent) {
+            if (!refCode) return;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(refCode)
+                    .then(() => { if (!silent) showToast('Refer Code Copied: ' + refCode); })
+                    .catch(() => {});
+            } else if (!silent) {
+                showToast('Refer Code: ' + refCode);
+            }
+        }
+
+        function normalizeDirectDownloadUrl(url) {
+            const raw = String(url || '').trim();
+            if (!raw) return '';
+            const gdFile = raw.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i);
+            const gdOpen = raw.match(/drive\.google\.com\/(?:open|uc)\?[^#]*\bid=([a-zA-Z0-9_-]+)/i);
+            const fileId = (gdFile && gdFile[1]) || (gdOpen && gdOpen[1]) || '';
+            if (fileId) {
+                return `https://drive.usercontent.google.com/download?id=${fileId}&export=download&confirm=t`;
+            }
+            if (/dropbox\.com\//i.test(raw)) {
+                return raw.replace(/[?&]dl=0\b/i, '').replace(/#.*$/, '') + (raw.includes('?') ? '&dl=1' : '?dl=1');
+            }
+            return raw;
+        }
+
+        function setApkUrl(url) {
+            if (!url) return;
+            const trimmed = String(url).trim();
+            if (!/^https?:\/\//i.test(trimmed) && !/\.apk(\?|$)/i.test(trimmed)) return;
+            DIRECT_APK_URL = normalizeDirectDownloadUrl(trimmed);
+            ['downloadNowBtn', 'menuDownloadLink'].forEach(btnId => {
+                const btn = document.getElementById(btnId);
+                if (!btn) return;
+                btn.href = DIRECT_APK_URL;
+                if (/\.apk(\?|$)/i.test(DIRECT_APK_URL) || /drive\.usercontent\.google\.com/i.test(DIRECT_APK_URL)) {
+                    btn.setAttribute('download', 'TurnamentCity.apk');
+                }
+            });
+        }
+
+        function onDownloadClick(e) {
+            if (refCode) {
+                copyRefCode(true);
+                recordDeferredReferral(true);
+            }
+            if (!DIRECT_APK_URL) {
+                e.preventDefault();
+                showToast('APK link coming soon!');
+                return;
+            }
+            showToast(refCode ? `Downloading APK (Refer: ${refCode})` : 'Downloading Turnament City APK...');
+        }
+
+        function extractWebsiteLinkVal(raw) {
+            if (raw === null || raw === undefined) return '';
+            if (typeof raw === 'string' || typeof raw === 'number') return String(raw).trim();
+            if (typeof raw === 'object') {
+                if (raw.enabled === false || raw.active === false) return '';
+                const v = raw.url || raw.link || raw.href || raw.value || raw.channel || raw.telegram || raw.whatsapp || raw.youtube || raw.facebook || '';
+                return (typeof v === 'string' || typeof v === 'number') ? String(v).trim() : '';
+            }
+            return '';
+        }
+
+        function setSocialLink(id, rawUrl) {
+            const el = document.getElementById(id);
+            const str = extractWebsiteLinkVal(rawUrl);
+            if (!el || !str) return;
+            let clean = str;
+            if (id === 'socialWhatsapp' && /^[0-9+\-\s]{7,}$/.test(clean)) {
+                const digits = clean.replace(/[^0-9]/g, '');
+                clean = 'https://wa.me/' + (digits.startsWith('0') ? ('88' + digits) : digits);
+            } else if (id === 'socialTelegram' && !/^https?:\/\//i.test(clean) && !/^tg:\/\//i.test(clean)) {
+                clean = /^(?:t\.me|telegram\.me)\//i.test(clean) ? ('https://' + clean) : ('https://t.me/' + clean.replace(/^@/, ''));
+            } else if (id === 'socialYoutube' && !/^https?:\/\//i.test(clean)) {
+                clean = clean.startsWith('@') ? ('https://www.youtube.com/' + clean) : ('https://' + clean);
+            } else if (id === 'socialFacebook' && !/^https?:\/\//i.test(clean)) {
+                clean = /^(?:www\.|m\.)?(?:facebook\.com|fb\.com|fb\.me)\//i.test(clean) ? ('https://' + clean) : ('https://facebook.com/' + clean.replace(/^@/, ''));
+            }
+            if (/^(?:https?|tg):\/\//i.test(clean)) {
+                el.href = clean;
+                el.dataset.ready = '1';
+            }
+        }
+
+        function onSocialClick(e, name) {
+            if (e.currentTarget.dataset.ready !== '1') {
+                e.preventDefault();
+                showToast(name + ' link will be available soon!');
+            }
+        }
+
+        function escHtml(s) {
+            return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+
+        function applySiteRemoteCfg(cfg) {
+            if (!cfg || typeof cfg !== 'object') return;
+            const nested = [cfg.support, cfg.links, cfg.social, cfg.socialLinks, cfg.channels, cfg.contact, cfg.referral, cfg.appUpdate, cfg.update].filter(x => x && typeof x === 'object');
+            const pickFromAll = keys => {
+                for (const obj of [cfg, ...nested]) {
+                    for (const k of keys) {
+                        const val = extractWebsiteLinkVal(obj[k]);
+                        if (val) return val;
+                    }
+                }
+                return '';
+            };
+            const directApk = pickFromAll(['apkUrl', 'downloadUrl']);
+            const fallbackApk = pickFromAll(['appUrl', 'updateUrl', 'url']);
+            const apk = directApk || (/\.apk(\?|$)|\/releases\/|drive\.google\.com|dropbox\.com/i.test(fallbackApk) ? fallbackApk : '');
+            if (apk && !/netlify\.app/i.test(apk)) setApkUrl(apk);
+
+            const rawVer = pickFromAll(['latestVersion', 'version']);
+            if (rawVer) {
+                const ver = String(rawVer).startsWith('v') ? rawVer : ('v' + rawVer);
+                const verEl = document.getElementById('versionTagText');
+                if (verEl) verEl.textContent = ver;
+                const navVer = document.getElementById('noticeAppVerLine');
+                if (navVer) navVer.textContent = `Latest Version: ${ver}`;
+            }
+
+            if (cfg.notice && cfg.notice.enabled !== false && cfg.notice.text) {
+                const ping = document.getElementById('notifPingDot');
+                if (ping) ping.classList.add('active');
+                const body = document.getElementById('noticeModalBody');
+                if (body) {
+                    const title = escHtml(cfg.notice.title || 'Admin Notice');
+                    const text = escHtml(cfg.notice.text).replace(/\n/g, '<br>');
+                    body.innerHTML = `<p><strong>${title}</strong></p><p>${text}</p>`;
+                }
+            }
+
+            const tg = pickFromAll(['telegram', 'telegramChannel', 'telegramChannelLink', 'telegramLink', 'telegramUrl', 'supportTelegram', 'officialTelegram', 'tgLink', 'tgUrl', 'channelLink']);
+            const yt = pickFromAll(['youtube', 'youtubeLink', 'youtubeUrl', 'youtubeChannel', 'ytLink', 'ytUrl']);
+            const fb = pickFromAll(['facebook', 'facebookLink', 'facebookUrl', 'facebookPage', 'fbLink', 'fbUrl']);
+            const wa = pickFromAll(['whatsapp', 'whatsappLink', 'whatsappUrl', 'whatsappNumber', 'supportWhatsapp', 'waLink']);
+            if (tg) setSocialLink('socialTelegram', tg);
+            if (yt) setSocialLink('socialYoutube', yt);
+            if (fb) setSocialLink('socialFacebook', fb);
+            if (wa) setSocialLink('socialWhatsapp', wa);
+        }
+
+        // Load live APK URL, Version, Notice & Support Links from Firebase RTDB (No user count loaded)
+        Promise.all([
+            fetch(DB_BASE + '/settings.json').then(r => r.ok ? r.json() : null).catch(() => null),
+            fetch(DB_BASE + '/appSettings.json').then(r => r.ok ? r.json() : null).catch(() => null)
+        ]).then(([sCfg, aCfg]) => {
+            if (sCfg) applySiteRemoteCfg(sCfg);
+            if (aCfg) applySiteRemoteCfg(aCfg);
+        }).catch(() => {});
+    </script>
+</body>
+</html>
